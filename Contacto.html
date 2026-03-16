@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: "Lucida Console", "Courier New", monospace;
+            background: linear-gradient(to right, rgb(186, 186, 213), rgb(155, 207, 234));
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+        }
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #333;
+        }
+
+        li {
+            float: left;
+        }
+
+        li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        li a:hover:not(.active) {
+            background-color: #6f6d6d;
+        }
+
+        .active {
+            background-color: #04AA6D;
+        }
+
+        h1 {
+            background-color: black;
+            padding: 10px;
+            margin: 0;
+            color: #92a4ff;
+        }
+
+        input[type=text],
+        input[type=email],
+        textarea,
+        select {
+            width: 100%;
+            padding: 12px 20px;
+            margin: 8px 0;
+            display: inline-block;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        input[type=submit] {
+            width: 100%;
+            background-color: #4CAF50;
+            color: white;
+            padding: 14px 20px;
+            margin: 8px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        input[type=submit]:hover {
+            background-color: #45a049;
+        }
+
+        div.contenedor-formulario {
+            border-radius: 5px;
+            background-color: #f2f2f2;
+            padding: 20px;
+        }
+
+        footer {
+            background-color: #333;
+            color: #cdc2c2;
+            padding: 10px;
+            text-align: center;
+            clear: both;
+            margin-top: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #FFF;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        th,
+        td {
+            padding: 12px 16px;
+            border: 1px solid rgba(0, 0, 0, 0.15);
+            text-align: left;
+        }
+
+        th {
+            background-color: #333;
+            color: #fff;
+            font-size: 1.1rem;
+        }
+
+        tr:nth-child(even) {
+            background: rgba(0, 0, 0, 0.03);
+        }
+
+        tr:hover {
+            background: rgba(0, 0, 0, 0.06);
+        }
+    </style>
+
+
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Contacto</h1>
+        <nav>
+            <ul>
+                <li><a href="Index.html">Home</a></li>
+                <li><a href="Preferencia.html">Preferencia</a></li>
+                <li><a href="Objetivos.html">Objetivos</a></li>
+                <li><a class="active" href="Contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <table>
+        <tr>
+            <th>Contacto</th>
+            <th>Informacion</th>
+        </tr>
+        <tr>
+            <td>gmail</td>
+            <td>sebascajuu98@gmail.com</td>
+        </tr>
+        <tr>
+            <td>Celular</td>
+            <td>+54 2665110070</td>
+        </tr>
+        <tr>
+            <td>Direccion</td>
+            <td>San Luis, Argentina</td>
+        </tr>
+        <tr>
+            <td>Red Social</td>
+            <td><a href="https://www.instagram.com/sebasca_12/" target="_blank">Mi Instragram</a></td>
+        </tr>
+        <tr>
+            <td>Mi GitHub</td>
+            <td><a href="https://github.com/sebascajuu98-coder" target="_blank">Mi GitHub</a></td>
+        </tr>
+    </table>
+    <footer>
+        <p>&copy 2026 Mi sitio web, todos mis derechos reservados</p>
+
+
+    </footer>
+
+</body>
+
+</html>

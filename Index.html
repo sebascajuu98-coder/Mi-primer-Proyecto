@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>Las Aventuras de Tintin</title>
+    <style>
+        body {
+            font-family: "Lucida Console", "Courier New", monospace;
+            background: linear-gradient(to right, rgb(186, 186, 213), rgb(155, 207, 234));
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+        }
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #333;
+        }
+
+        li {
+            float: left;
+        }
+
+        li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        li a:hover:not(.active) {
+            background-color: #6f6d6d;
+        }
+
+        .active {
+            background-color: #04AA6D;
+        }
+
+        h1 {
+            background-color: black;
+            padding: 10px;
+            margin: 0;
+            color: #92a4ff;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.5;
+            margin-bottom: 50px;
+        }
+
+        .image {
+            float: right;
+            margin: 0 0 20px 20px;
+            max-width: 25%;
+            height: auto;
+        }
+
+        .image2 {
+            float: left;
+            margin: 0 20px 20px 0;
+            max-width: 25%;
+            height: auto;
+        }
+
+        .article {
+            width: 70%;
+            background-color: #FFF;
+            padding: 10px;
+            margin: 10px auto;
+            border: 1px solid #CCC;
+        }
+
+        .layout {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .left-images,
+        .right-images {
+            width: 20%;
+            padding: 10px;
+        }
+
+        .main {
+            width: 60%;
+        }
+
+        .image,
+        .image2 {
+            margin: 10px auto;
+            max-width: 100%;
+            height: auto;
+        }
+
+        footer {
+            background-color: #333;
+            color: #cdc2c2;
+            padding: 10px;
+            text-align: center;
+            clear: both;
+            margin-top: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Las Aventuras de Tintin</h1>
+        <nav>
+            <ul>
+                <li><a class="active" href="Index.html">Home</a></li>
+                <li><a href="Preferencia.html">Preferencia</a></li>
+                <li><a href="Objetivos.html">Objetivos</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <h2>Sus Aventuras</h2>
+        <hr>
+        <div class="layout">
+            <div class="left-images">
+                <img class="image2" src="assets/img/Calsitenia.png" alt="bicicleta" width="300">
+                <img class="image2" src="assets/img/Bicicleta.png" alt="entrenando" width="300">
+            </div>
+            <div class="main">
+                <article class="container">
+                    <h3>La vida de Tintin</h3>
+                    <p>Juan Carreño tiene 27 años y es oriundo de San Luis, Argentina. Se caracteriza por ser una
+                        persona
+                        curiosa y con ganas constantes de aprender, especialmente en el mundo de la tecnología y la
+                        programación, área que le despierta un gran interés y en la que busca crecer y desarrollarse.
+                    </p>
+                    <p>Disfruta
+                        comprender cómo funcionan las cosas y le gusta estudiar para mejorar sus conocimientos, con el
+                        objetivo
+                        de convertirse cada vez más en un profesional preparado y capaz dentro del ámbito digital.</p>
+                    <p>En su tiempo libre, Juan disfruta de actividades al aire libre y del movimiento. Le gusta
+                        practicar
+                        calistenia y salir a andar en bicicleta, especialmente por rutas y caminos que le permitan
+                        conectarse
+                        con la naturaleza y despejar la mente.</p>
+                    <p>Entre sus mayores sueños se encuentra tener una moto trail, con
+                        la que espera poder viajar y recorrer distintos lugares, combinando su espíritu aventurero con
+                        su pasión
+                        por explorar nuevos caminos y experiencias.</p>
+                </article>
+            </div>
+            <div class="right-images">
+                <img class="image" src="assets/img/Programando.png" alt="Programando" width="350px">
+                <img class="image" src="assets/img/En moto.png" alt="En moto" width="350px">
+            </div>
+        </div>
+
+
+
+
+    </header>
+
+    <footer>
+        <p>&copy 2026 Mi sitio web, todos mis derechos reservados</p>
+
+    </footer>
+
+
+
+
+
+</body>
+
+</html>

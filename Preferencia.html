@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>Las Aventuras de Tintin</title>
+    <style>
+        body {
+            font-family: "Lucida Console", "Courier New", monospace;
+            background: linear-gradient(to right, rgb(186, 186, 213), rgb(155, 207, 234));
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+        }
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #333;
+        }
+
+        li {
+            float: left;
+        }
+
+        li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        li a:hover:not(.active) {
+            background-color: #6f6d6d;
+        }
+
+        .active {
+            background-color: #04AA6D;
+        }
+
+        h1 {
+            background-color: black;
+            padding: 10px;
+            margin: 0;
+            color: #92a4ff;
+        }
+
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #FFF;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        th, td {
+            padding: 12px 16px;
+            border: 1px solid rgba(0, 0, 0, 0.15);
+            text-align: left;
+        }
+
+        th {
+            background-color: #333;
+            color: #fff;
+            font-size: 1.1rem;
+        }
+
+        tr:nth-child(even) {
+            background: rgba(0, 0, 0, 0.03);
+        }
+
+        tr:hover {
+            background: rgba(0, 0, 0, 0.06);
+        }
+
+        footer {
+            background-color: #333;
+            color: #cdc2c2;
+            padding: 10px;
+            text-align: center;
+            clear: both;
+            margin-top: auto;
+        }
+    </style>
+
+
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Preferencias</h1>
+        <nav>
+            <ul>
+                <li><a href="Index.html">Home</a></li>
+                <li><a class="active" href="Preferencia.html">Preferencia</a></li>
+                <li><a href="Objetivos.html">Objetivos</a></li>
+                <li><a href="Contacto.html">Contacto</a></li>
+            </ul>
+
+        </nav>
+        <hr>
+        <div class="container">
+            <table>
+                <thead>
+                    <tr>
+                        <th colspan="2">Preferencias</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Programación</td>
+                        <td>Me gusta aprender programación web, desarrollar páginas y mejorar mis habilidades en HTML, CSS y tecnologías digitales.</td>
+                    </tr>
+                    <tr>
+                        <td>Aprendizaje</td>
+                        <td>Disfruto estudiar constantemente para crecer como programador y profesional.</td>
+                    </tr>
+                    <tr>
+                        <td>Actividad física</td>
+                        <td>Practico calistenia para mantenerme fuerte, disciplinado y con buena salud.</td>
+                    </tr>
+                    <tr>
+                        <td>Ciclismo</td>
+                        <td>Me gusta andar en bicicleta por rutas y paisajes naturales.</td>
+                    </tr>
+                    <tr>
+                        <td>Aventura</td>
+                        <td>Mi sueño es tener una moto trail para viajar y recorrer diferentes lugares.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+
+
+    </header>
+
+    <footer>
+        <p>&copy 2026 Mi sitio web, todos mis derechos reservados</p>
+
+    </footer>
+
+
+
+
+
+</body>
+
+</html>
